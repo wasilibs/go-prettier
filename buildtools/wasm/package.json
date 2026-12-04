@@ -14,12 +14,12 @@
   "dependencies": {
     "esbuild": "^0.28.2",
     "mvdan-sh": "^0.10.1",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2.6.10",
     "@types/quickjs": "github:Gottox/quickjs-dts",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2"
   }
 }
