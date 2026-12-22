@@ -16,30 +16,30 @@ External plugins are not supported because the entire bundle must be compiled to
 bundle all standard prettier plugins (e.g., JS, YAML, Markdown) along with the following third-party
 plugins:
 
-* [prettier-plugin-sh][4]: shell, Dockerfile, properties, etc
-* prettier-plugin-go: a custom plugin included in this bundle which formats Go code using `gofmt`.
-  Not intended to be used to format Go source files but will allow snippets in markdown files to be
-  formatted.
+*   [prettier-plugin-sh][4]: shell, Dockerfile, properties, etc
+*   prettier-plugin-go: a custom plugin included in this bundle which formats Go code using `gofmt`.
+    Not intended to be used to format Go source files but will allow snippets in markdown files to be
+    formatted.
 
 ## Behavior differences
 
-* If `.gitignore` is specified as an ignore path (included by default), all `.gitignore` files found
-  searching up to a `.git` directory will be used. Prettier only looks in the current directory. We
-  have changed the behavior since it seems most intuitive for `.gitignore` to be applied in the same
-  way as git. This will generally result in less files to process without changing the result on
-  actual source-controlled files. `.prettierignore` or any other ignore file will only be resolved
-  against the current directory.
-* External plugins are not supported.
-* Caching is not supported.
-* Config must be JSON, YAML, or TOML. JS configs are not supported.
-* Formatting options via CLI flags are not supported. Use a prettier config to make sure it is reflected
-  in IDE integrations.
-* Performance is worse for many files. The intent is to format a few yaml or markdown type files
-  in a Go repository but not to replace formatting in a full NodeJS project. It is recommended to
-  specify globs for the files that should be formatted rather than relying on auto-detection on a
-  large directory.
-* Other minor features, mostly for editor integration, are not supported. Check the CLI usage for
-  what flags are supported.
+*   If `.gitignore` is specified as an ignore path (included by default), all `.gitignore` files found
+    searching up to a `.git` directory will be used. Prettier only looks in the current directory. We
+    have changed the behavior since it seems most intuitive for `.gitignore` to be applied in the same
+    way as git. This will generally result in less files to process without changing the result on
+    actual source-controlled files. `.prettierignore` or any other ignore file will only be resolved
+    against the current directory.
+*   External plugins are not supported.
+*   Caching is not supported.
+*   Config must be JSON, YAML, or TOML. JS configs are not supported.
+*   Formatting options via CLI flags are not supported. Use a prettier config to make sure it is reflected
+    in IDE integrations.
+*   Performance is worse for many files. The intent is to format a few yaml or markdown type files
+    in a Go repository but not to replace formatting in a full NodeJS project. It is recommended to
+    specify globs for the files that should be formatted rather than relying on auto-detection on a
+    large directory.
+*   Other minor features, mostly for editor integration, are not supported. Check the CLI usage for
+    what flags are supported.
 
 ## Installation
 
